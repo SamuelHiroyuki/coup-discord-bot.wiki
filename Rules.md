@@ -1,1 +1,0 @@
-> You are the head of a family in an Italian city-state run by a weak, corrupt and intriguing court. You are trying to control the city through manipulation, bluffing and bribery to come to power. Its aim is to destroy the influence of all other families, forcing them into exile. **Only one family will survive...**
